@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://katewalk61.github.io/kate-quilts/sitemap.xml
